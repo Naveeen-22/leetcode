@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/Naveeen-22/leetcode/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/Naveeen-22/leetcode/tree/master/0733-flood-fill) |
 | [0827-making-a-large-island](https://github.com/Naveeen-22/leetcode/tree/master/0827-making-a-large-island) |
+| [0860-lemonade-change](https://github.com/Naveeen-22/leetcode/tree/master/0860-lemonade-change) |
 | [0877-stone-game](https://github.com/Naveeen-22/leetcode/tree/master/0877-stone-game) |
 | [0904-fruit-into-baskets](https://github.com/Naveeen-22/leetcode/tree/master/0904-fruit-into-baskets) |
 | [0912-sort-an-array](https://github.com/Naveeen-22/leetcode/tree/master/0912-sort-an-array) |
@@ -731,6 +732,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0044-wildcard-matching](https://github.com/Naveeen-22/leetcode/tree/master/0044-wildcard-matching) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Naveeen-22/leetcode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+| [0860-lemonade-change](https://github.com/Naveeen-22/leetcode/tree/master/0860-lemonade-change) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
